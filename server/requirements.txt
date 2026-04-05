@@ -1,0 +1,13 @@
+# Server dependencies for Docker deployment
+# Aligned with pyproject.toml
+
+openenv-core>=0.2.2
+fastapi>=0.115.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.0
+yfinance>=0.2.40
+pandas>=2.0
+numpy>=1.26
+python-dotenv>=1.0
+openai>=1.0.0
+gradio>=4.0.0

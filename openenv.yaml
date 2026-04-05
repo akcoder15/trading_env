@@ -1,0 +1,21 @@
+spec_version: 1
+name: trading_env
+version: 0.1.0
+description: >
+  Multi-task portfolio trading simulation environment for the OpenEnv Hackathon.
+  Agents make buy/sell/hold decisions on real stock tickers (AAPL, MSFT, GOOGL, AMZN, SPY)
+  over 30-day episodes with three graded tasks: beat_cash, beat_index, and sharpe_target.
+  Features realistic 0.1% transaction fees and dense reward signals.
+type: typed
+runtime: docker
+app: trading_env.app
+port: 8000
+environment:
+  ENABLE_WEB_INTERFACE: "true"
+tasks:
+  - id: beat_cash
+    description: Grow portfolio value above initial $10,000 cash benchmark
+  - id: beat_index
+    description: Outperform the SPY (S&P 500) index over the episode
+  - id: sharpe_target
+    description: Achieve high risk-adjusted returns with controlled drawdown
