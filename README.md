@@ -305,10 +305,5 @@ trade_env/
 - [x] Hugging Face Spaces ready
 - [x] Documentation complete
 
-## License
-
-MIT License
-
 ## Acknowledgments
-
 Built for the Scaler × Meta × PyTorch OpenEnv Hackathon 2026.
